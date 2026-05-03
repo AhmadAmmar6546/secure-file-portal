@@ -1,0 +1,119 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Deep Navy Background */
+    color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #1e293b; /* Card Background */
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #38bdf8; /* Sky Blue accent */
+}
+
+p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+/* --- Form Styles --- */
+.input-group {
+    text-align: left;
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+input[type="file"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background-color: #0f172a;
+    color: white;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+.btn-upload {
+    width: 100%;
+    padding: 12px;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.btn-upload:hover {
+    background-color: #0ea5e9;
+}
+
+.btn-upload:disabled {
+    background-color: #64748b;
+    cursor: not-allowed;
+}
+
+/* --- Result Area (The Link Box) --- */
+#resultArea {
+    background-color: #0f172a !important; /* Overriding inline style */
+    border: 1px solid #38bdf8;
+    margin-top: 1.5rem;
+}
+
+#linkInput {
+    background: #1e293b;
+    color: #38bdf8;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    outline: none;
+}
+
+#copyBtn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: transform 0.1s;
+}
+
+#copyBtn:active {
+    transform: scale(0.95);
+}
+
+/* Ensure the result area takes up full width inside the container */
+#resultArea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#resultArea p {
+    text-align: left;
+    margin-top: 0;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self';">
+    <title>Secure Share | Final Year Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Secure File Distribution Portal</h1>
+        <p>Upload a file to generate a time-bound secure link.</p>
+        
+        <form action="/upload" method="POST" enctype="multipart/form-data" class="upload-form">
+            <div class="input-group">
+                <label>Select File:</label>
+                <input type="file" name="myFile" required>
+            </div>
+
+            <div class="input-group">
+                <label>Set Password:</label>
+                <!-- Added autocomplete="new-password" to stop the 4-dot autofill -->
+                <input type="password" name="password" placeholder="Leave empty for no password" autocomplete="new-password">
+            </div>
+
+            <div class="input-group">
+                <label>Expires In:</label>
+                <select name="expiry">
+                    <option value="1">1 Hour</option>
+                    <option value="6">6 Hours</option>
+                    <option value="24">24 Hours (1 Day)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-upload">Secure Upload</button>
+        </form>
+
+        <!-- MOVED INSIDE THE CONTAINER -->
+        <div id="resultArea" style="display: none; margin-top: 20px; padding: 15px; background: #0f172a; border-radius: 8px; border: 1px solid #38bdf8;">
+            <p style="margin-bottom: 10px; color: #38bdf8;"><strong>Your Secure Link:</strong></p>
+            <div style="display: flex; gap: 5px;">
+                <input type="text" id="linkInput" readonly style="flex: 1; padding: 8px; background: #1e293b; color: white; border: 1px solid #334155; border-radius: 4px;">
+                <button id="copyBtn" style="padding: 8px 15px; cursor: pointer; background: #38bdf8; border: none; border-radius: 4px; font-weight: bold;">Copy</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
